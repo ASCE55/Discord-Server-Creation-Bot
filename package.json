@@ -1,0 +1,14 @@
+{
+  "name": "community-bot",
+  "version": "1.0.0",
+  "description": "Discord server setup bot for student/developer community",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.0",
+    "dotenv": "^16.4.5",
+    "express": "^5.2.1"
+  }
+}
